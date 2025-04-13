@@ -32,6 +32,10 @@ Ensure that your internet connection is stable and that the providers are enable
 
 Check your Kodi video settings and ensure they are set to the default settings. You can also try reinstalling InputStream Adaptive.
 
+### Why is the playback buffering?
+
+Reinstall your InputStream Adaptive and ensure that you have Ipv6 disabled on your device or router. You can also try unplugging your router or device and plug it back in.
+
 ### How do I enable subtitles for dubbed streams?
 
 You can enable automatic subtitles for dubbed streams in the Playback settings of the addon.
